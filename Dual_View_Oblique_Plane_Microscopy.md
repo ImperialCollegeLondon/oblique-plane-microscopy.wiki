@@ -1,11 +1,13 @@
 # Components
 Parts list... <br>
-
+Omicron LightHUB base CAD <br>
+TL2 doublet custom mount CAD <br>
 PIMag base CAD <br>
 PIMag middle piece CAD <br>
 PIMag alignment top piece CAD <br>
 PIMag 17.5 deg prism mirror CAD <br>
 PIMag 22.5 deg prism mirror CAD <br>
+Interlock cable wiring <br>
 
 # Protocols
 
