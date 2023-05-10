@@ -1,5 +1,3 @@
-Dual-View Oblique Plane Microscopy
-
 Alignment protocol
 
 Image acquisition software
