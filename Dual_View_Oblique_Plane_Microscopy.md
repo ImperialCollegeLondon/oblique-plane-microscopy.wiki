@@ -1,18 +1,7 @@
-# Alignment protocol
-
-this is the .docx file initially drafted by Liuba and Nils
-
-# Image acquisition software
-
-description of a NIS Elements JOBS script for image acquisition
-
-# Image acquisition protocols
-
-material from Hugh's wiki
-
-# Image reslicing and fusion
-
-description of how to run FIJI reslicing and fusion script
+#[Alignment protocol](dOPM_alignment_protocol) <br>
+#[Image acquisition software](dOPM_image_acquisition_software) <br>
+#[Image acquisition protocols](dOPM_image_acquisition_protocols) <br>
+#[Image reslicing and fusion](dOPM_image_reslicing_and_fusion) <br>
 
 # Papers on dOPM:
 
