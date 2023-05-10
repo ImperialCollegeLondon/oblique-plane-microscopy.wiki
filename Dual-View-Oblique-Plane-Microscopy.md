@@ -1,4 +1,4 @@
-_Alignment protocol_
+_Alignment protocol_ - this is the .docx file initially drafted by Liuba and Nils
 
 _Image acquisition software_
 
