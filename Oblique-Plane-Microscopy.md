@@ -23,3 +23,12 @@ V. Maioli, G. Chennell, H. Sparks, T. Lana, S. Kumar, D. Carling, A. Sardini and
 Scientific Reports 6, 37777 (2016) <br>
 [http://dx.doi.org/10.1038/srep37777](http://dx.doi.org/10.1038/srep37777)
 
+Environmentally dependent and independent control of cell shape determination during melanoma invasion <br>
+L. G. Dent, N. Curry, H. Sparks, V. Bousgouni, V. Maioli, S. Kumar, I. Munro, C. Dunsby and C. Bakal <br>
+bioRxiv <br>
+[https://doi.org/10.1101/2021.10.11.463377](https://doi.org/10.1101/2021.10.11.463377)
+
+3D single-cell shape analysis using geometric deep learning <br>
+M. De Vries, L. Dent, N. Curry, L. Rowe-Brown, V. Bousgouni, A. Tyson, C. Dunsby, C. Bakal <br>
+bioRxiv <br>
+[https://doi.org/10.1101/2022.06.17.496550](https://doi.org/10.1101/2022.06.17.496550)
