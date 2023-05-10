@@ -6,8 +6,6 @@ Image acquisition protocols
 
 Image reslicing and fusion
 
-
-
 Papers:
 
 Dual-view oblique plane microscopy (dOPM) <br>
