@@ -1,2 +1,2 @@
 [Home](home) <br>
-[dOPM](dual view oblique plane microscopy)
+[dOPM](Dual View Oblique Plane Microscopy)
