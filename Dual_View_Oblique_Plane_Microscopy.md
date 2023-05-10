@@ -1,6 +1,11 @@
+# Protocols
+
 [Alignment protocol](dOPM_alignment_protocol) <br>
-[Image acquisition software](dOPM_image_acquisition_software) <br>
 [Image acquisition protocols](dOPM_image_acquisition_protocols) <br>
+
+# Software
+
+[Image acquisition software](dOPM_image_acquisition_software) <br>
 [Image reslicing and fusion](dOPM_image_reslicing_and_fusion) <br>
 
 # Papers on dOPM:
