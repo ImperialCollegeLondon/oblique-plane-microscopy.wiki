@@ -1,6 +1,3 @@
-Oblique Plane Microscopy (OPM)
-
-
 Papers on OPM:
 
 Optically sectioned imaging by oblique plane microscopy <br>
