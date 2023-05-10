@@ -1,3 +1,12 @@
+# Components
+Parts list...
+
+PIMag base CAD
+PIMag middle piece CAD
+PIMag alignment top piece CAD
+PIMag 17.5 deg prism mirror CAD
+PIMag 22.5 deg prism mirror CAD
+
 # Protocols
 
 [Alignment protocol](dOPM_alignment_protocol) <br>
