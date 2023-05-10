@@ -1,10 +1,10 @@
-Alignment protocol
+_Alignment protocol_
 
-Image acquisition software
+_Image acquisition software_
 
-Image acquisition protocols
+_Image acquisition protocols_
 
-Image reslicing and fusion
+_Image reslicing and fusion_
 
 Papers on dOPM:
 
