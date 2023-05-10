@@ -6,7 +6,7 @@ Image acquisition protocols
 
 Image reslicing and fusion
 
-Papers:
+Papers on dOPM:
 
 Dual-view oblique plane microscopy (dOPM) <br>
 H. Sparks, L. Dent, C. Bakal, A. Behrens, G. Salbreux and C. Dunsby <br>
