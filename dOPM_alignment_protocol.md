@@ -1,1 +1,1 @@
-Doc drafted by Nils and Liuba 
+dOPM alignment protocol [v1.00](alignment-protocol/dOPM_Construction_and_Alignment_v1.00.pdf)
