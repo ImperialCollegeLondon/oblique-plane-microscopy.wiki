@@ -1,6 +1,6 @@
 # Components
-[Parts list](../blob/master/parts-list/Full-dOPM-parts-list-v1.00.xlsx)
-Custom Thorlabs post heights and quantities <br>
+[Parts list](../blob/master/parts-list/Full-dOPM-parts-list-v1.00.xlsx) <br>
+[Modifications to Thorlabs parts](../blob/master/parts-list/Thorlabs-parts-modifications.xlsx) <br>
 Omicron LightHUB base CAD <br>
 PBS mount CAD <br>
 TL2 doublet custom mount CAD <br>
