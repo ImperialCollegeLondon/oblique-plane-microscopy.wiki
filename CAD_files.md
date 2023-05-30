@@ -1,11 +1,13 @@
-CAD files
+Omicron LightHUB base (Laser Base)
+- [Part](CAD-files/Laser Base.SLDPRT)
+- [Drawing](CAD-files/Laser Base.SLDDRW)
+- pdf <br>
 
-Omicron LightHUB base CAD <br>
-PBS mount CAD <br>
-TL2 doublet custom mount CAD <br>
-PIMag base CAD <br>
-PIMag middle piece CAD <br>
-PIMag alignment top piece CAD <br>
+PBS mount <br>
+TL2 doublet custom mount (31.5mm Lens Mount) - Part - Drawing - pdf <br>
+PIMag base <br>
+PIMag prism mount pedestal <br>
+PIMag alignment plate CAD - <br>
 PIMag 17.5 deg prism mirror CAD <br>
 PIMag 22.5 deg prism mirror CAD <br>
 Enclosure parts list/diag/CAD
