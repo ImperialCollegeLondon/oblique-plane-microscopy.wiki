@@ -26,11 +26,9 @@ Use the yellow icon with the arrow to import .bin files from this repo into NIS-
 <img src="https://github.com/ImperialCollegeLondon/oblique-plane-microscopy/blob/main/Nikon_acquisition_software_guides/pictures/JOBsExplorerImportJOBDefinitions.PNG" width="400" height="100">
 
 ## Export
-Right click on the JOBS scripts explorer window space to export .bin files from NIS0-Elements
+Right click on the JOBS scripts explorer window space to export .bin files from NIS-Elements
 
 <img src="https://github.com/ImperialCollegeLondon/oblique-plane-microscopy/blob/main/Nikon_acquisition_software_guides/pictures/JOBsExplorer_ExportJOBDefinitions.PNG" width="400" height="400">
-
-![asdf](../blob/master/Nikon_acquisition_software_guides/pictures/JOBsExplorerImportJOBDefinitions.PNG)
 
 # NIS Elements JOBS scripts
 
