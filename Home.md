@@ -4,4 +4,4 @@ The group's webpage, is [here](https://www.imperial.ac.uk/photonics/research/bio
 
 Our CRUK Accelerator Mach3Cancer webpage is [here](https://mach3cancer.org/).
 
-Please use the menu on the right to browse the contents of this wiki.
+Please use the sidebar on the right to browse the contents of this wiki.
