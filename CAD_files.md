@@ -1,4 +1,4 @@
-Omicron LightHUB base (Laser Base)
+Omicron LightHUB base (Laser Base):
 - [Part](../blob/master/CAD-files/Laser_Base.SLDPRT)
 - [Drawing](../blob/master/CAD-files/Laser_Base.SLDDRW)
 - [pdf](../blob/master/CAD-files/Laser_Base.pdf)
@@ -46,9 +46,9 @@ PIMag 45 deg prism mirror (Prism Mount 45 deg)
 
 Objective water cap for 60x/1.2NA water (Objective Water Cap)
 - [Part](../blob/master/CAD-files/Objective_Water_Cap.SLDPRT)
-- [Drawing](../blob/master/CAD-files/Objective_Water_Cap.SLDDRW)
+- Drawing
 - [pdf](../blob/master/CAD-files/Objective_Water_Cap.pdf)
 <br>
 
-Enclosure parts list/diag/CAD
+Enclosure parts list/diag/CAD <br>
 Interlock cable wiring <br>
