@@ -1,1 +1,1 @@
-Bits from Hugh's wiki
+Image acquisition protocols
