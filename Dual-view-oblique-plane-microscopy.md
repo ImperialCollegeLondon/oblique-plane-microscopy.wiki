@@ -13,7 +13,7 @@
 [Image acquisition software](dOPM_image_acquisition_software) <br>
 [Image reslicing and fusion](dOPM_image_reslicing_and_fusion) <br>
 
-# Papers on dOPM:
+# Papers on dOPM
 
 Dual-view oblique plane microscopy (dOPM) <br>
 H. Sparks, L. Dent, C. Bakal, A. Behrens, G. Salbreux and C. Dunsby <br>
