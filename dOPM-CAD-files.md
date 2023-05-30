@@ -15,7 +15,7 @@ PIMag base (MT401_M-Solidworks) <br>
 - [Drawing](../blob/master/CAD-files/MT401_M-Solidworks.SLDDRW)
 - [pdf](../blob/master/CAD-files/MT401_M-Solidworks.pdf)
 
-PIMag adaptor plate <br>
+_PIMag adaptor plate_ <br>
 
 Prism alignment plate
 - [Part](../blob/master/CAD-files/Prism_Alignment_Plate.SLDPRT)
