@@ -1,7 +1,7 @@
 Omicron LightHUB base (Laser Base)
-- [Part](CAD-files/Laser Base.SLDPRT)
-- [Drawing](CAD-files/Laser Base.SLDDRW)
-- pdf <br>
+[Part](../blob/master/CAD-files/Laser Base.SLDPRT)
+[Drawing](../blob/master/CAD-files/Laser Base.SLDDRW)
+pdf <br>
 
 PBS mount <br>
 TL2 doublet custom mount (31.5mm Lens Mount) - Part - Drawing - pdf <br>
