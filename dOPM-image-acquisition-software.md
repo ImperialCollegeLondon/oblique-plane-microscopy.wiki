@@ -51,6 +51,6 @@ Brightfield
 - [Binary](../blob/master/Nikon_acquisition_software_guides/Brightfield.bin)
 
 Acquisition and beads acquisition JOBS script
-- [Guide](../blob/master/Nikon_acquisition_software_guides/Acquisition_JOBS_script.pdf)
-- [Guide](../blob/master/Nikon_acquisition_software_guides/Acquisition_beads_JOBS_script.pdf)
+- [Guide for image acquisition](../blob/master/Nikon_acquisition_software_guides/Acquisition_JOBS_script.pdf)
+- [Guide for bead acquisition](../blob/master/Nikon_acquisition_software_guides/Acquisition_beads_JOBS_script.pdf)
 - [Binary](../blob/master/Nikon_acquisition_software_guides/dOPM_acquisition.bin)
