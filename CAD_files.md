@@ -1,7 +1,7 @@
 Omicron LightHUB base (Laser Base)
-- [Part](../blob/master/CAD-files/Laser-Base.SLDPRT)
-- [Drawing](../blob/master/CAD-files/Laser-Base.SLDDRW)
-- [pdf](../blob/master/CAD-files/Laser-Base.pdf)
+- [Part](../blob/master/CAD-files/Laser_Base.SLDPRT)
+- [Drawing](../blob/master/CAD-files/Laser_Base.SLDDRW)
+- [pdf](../blob/master/CAD-files/Laser_Base.pdf)
 <br>
 
 PBS mount <br>
@@ -13,9 +13,30 @@ TL2 doublet custom mount (31.5mm Lens Mount)
 <br>
 
 PIMag base <br>
-PIMag prism mount pedestal <br>
-PIMag alignment plate CAD - <br>
-PIMag 17.5 deg prism mirror CAD <br>
-PIMag 22.5 deg prism mirror CAD <br>
+
+PIMag prism mount pedestal (Prism Mount Pedestal)
+- [Part](../blob/master/CAD-files/Prism_Mount_Pedestal.SLDPRT)
+- [Drawing](../blob/master/CAD-files/Prism_Mount_Pedestal.SLDDRW)
+- [pdf](../blob/master/CAD-files/Prism_Mount_Pedestal.pdf)
+<br>
+
+Prism alignment plate
+- [Part](../blob/master/CAD-files/Prism_Alignment_Plate.SLDPRT)
+- [Drawing](../blob/master/CAD-files/Prism_Alignment_Plate.SLDDRW)
+- [pdf](../blob/master/CAD-files/Prism_Alignment_Plate.pdf)
+<br>
+
+PIMag 35 deg prism mirror mount (Prism Mount 35 deg)
+- [Part](../blob/master/CAD-files/Prism_Mount_35deg.SLDPRT)
+- [Drawing](../blob/master/CAD-files/Prism_Mount_35deg.SLDDRW)
+- [pdf](../blob/master/CAD-files/Prism_Mount_35deg.pdf)
+<br>
+
+PIMag 45 deg prism mirror (Prism Mount 45 deg)
+- [Part](../blob/master/CAD-files/Prism_Mount_45deg.SLDPRT)
+- [Drawing](../blob/master/CAD-files/Prism_Mount_45deg.SLDDRW)
+- [pdf](../blob/master/CAD-files/Prism_Mount_45deg.pdf)
+<br>
+
 Enclosure parts list/diag/CAD
 Interlock cable wiring <br>
