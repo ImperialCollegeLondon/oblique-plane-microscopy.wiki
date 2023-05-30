@@ -17,15 +17,20 @@ PIMag base (MT401_M-Solidworks) <br>
 
 PIMag adaptor plate <br>
 
+Prism alignment plate
+- [Part](../blob/master/CAD-files/Prism_Alignment_Plate.SLDPRT)
+- [Drawing](../blob/master/CAD-files/Prism_Alignment_Plate.SLDDRW)
+- [pdf](../blob/master/CAD-files/Prism_Alignment_Plate.pdf)
+
 PIMag prism mount pedestal (Prism Mount Pedestal)
 - [Part](../blob/master/CAD-files/Prism_Mount_Pedestal.SLDPRT)
 - [Drawing](../blob/master/CAD-files/Prism_Mount_Pedestal.SLDDRW)
 - [pdf](../blob/master/CAD-files/Prism_Mount_Pedestal.pdf)
 
-Prism alignment plate
-- [Part](../blob/master/CAD-files/Prism_Alignment_Plate.SLDPRT)
-- [Drawing](../blob/master/CAD-files/Prism_Alignment_Plate.SLDDRW)
-- [pdf](../blob/master/CAD-files/Prism_Alignment_Plate.pdf)
+PIMag 0 deg mirror mount (Mirror Mount - Newport Flat Mirror Mount)
+- [Part](../blob/master/CAD-files/Mirror_Mount_-_Newport_Flat_Mirror_Mount.SLDPRT)
+- [Drawing](../blob/master/CAD-files/Mirror_Mount_-_Newport_Flat_Mirror_Mount.SLDDRW)
+- [pdf](../blob/master/CAD-files/Mirror_Mount_-_Newport_Flat_Mirror_Mount.pdf)
 
 PIMag 35 deg prism mirror mount (Prism Mount 35 deg)
 - [Part](../blob/master/CAD-files/Prism_Mount_35deg.SLDPRT)
@@ -44,4 +49,5 @@ Objective water cap for 60x/1.2NA water (Objective Water Cap)
 <br>
 
 Enclosure parts list/diag/CAD <br>
+
 Interlock cable wiring <br>
