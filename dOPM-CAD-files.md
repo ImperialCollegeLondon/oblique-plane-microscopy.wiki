@@ -1,4 +1,4 @@
-Omicron LightHUB base (Laser Base):
+Omicron LightHUB base (Laser Base)
 - [Part](../blob/master/CAD-files/Laser_Base.SLDPRT)
 - [Drawing](../blob/master/CAD-files/Laser_Base.SLDDRW)
 - [pdf](../blob/master/CAD-files/Laser_Base.pdf)
