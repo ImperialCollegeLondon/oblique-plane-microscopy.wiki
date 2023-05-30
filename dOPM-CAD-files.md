@@ -3,7 +3,7 @@ Omicron LightHUB base (Laser Base):
 - [Drawing](../blob/master/CAD-files/Laser_Base.SLDDRW)
 - [pdf](../blob/master/CAD-files/Laser_Base.pdf)
 
-PBS mount <br>
+_PBS mount_ <br>
 
 TL2 doublet custom mount (31.5mm Lens Mount)
 - [Part](../blob/master/CAD-files/31.5mm_Lens_Mount.SLDPRT)
@@ -44,7 +44,7 @@ PIMag 45 deg prism mirror (Prism Mount 45 deg)
 
 Objective water cap for 60x/1.2NA water (Objective Water Cap)
 - [Part](../blob/master/CAD-files/Objective_Water_Cap.SLDPRT)
-- Drawing
+- _Drawing_
 - [pdf](../blob/master/CAD-files/Objective_Water_Cap.pdf)
 <br>
 
