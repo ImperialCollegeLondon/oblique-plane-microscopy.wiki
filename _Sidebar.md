@@ -1,6 +1,7 @@
 [Home](home) <br>
 [OPM](oblique_plane_microscopy) <br>
 [dOPM](dual_view_oblique_plane_microscopy) <br>
+o [CAD files](CAD_files) <br>
 o [Alignment protocol](dOPM_alignment_protocol) <br>
 o [Image acquisition protocols](dOPM_image_acquisition_protocols) <br>
 o [Image acquisition software](dOPM_image_acquisition_software) <br>
