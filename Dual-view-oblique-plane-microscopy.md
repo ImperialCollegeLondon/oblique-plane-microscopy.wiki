@@ -1,3 +1,6 @@
+# Disclaimer
+The authors do not make any representations as to the completeness or the accuracy of the information contained herein, and disclaim any liability for damages or injuries, whether caused by or arising from the lack of completeness, inaccuracies of the information, misinterpretations of the directions or information or otherwise. The authors, contributors, and owners expressly disclaim any implied warranties and or fitness of use for any particular purpose, even if a particular purpose is indicated in the text.
+
 # Components
 [Parts list](../blob/master/parts-list/Full-dOPM-parts-list-v1.00.xlsx) <br>
 [Modifications to Thorlabs parts](../blob/master/parts-list/Thorlabs-parts-modifications.xlsx) <br>
