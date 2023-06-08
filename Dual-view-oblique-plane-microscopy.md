@@ -8,7 +8,7 @@ The authors do not make any representations as to the completeness or the accura
 
 # Protocols
 
-[Alignment protocol](dOPM_alignment_protocol) <br>
+[Alignment protocol](dOPM-alignment-protocol) <br>
 [Image acquisition protocols](dOPM_image_acquisition_protocols) <br>
 
 # Software
