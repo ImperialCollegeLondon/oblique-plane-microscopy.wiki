@@ -9,12 +9,12 @@ The authors do not make any representations as to the completeness or the accura
 # Protocols
 
 [Alignment protocol](dOPM-alignment-protocol) <br>
-[Image acquisition protocols](dOPM_image_acquisition_protocols) <br>
+[Image acquisition protocols](dOPM-image-acquisition-protocols) <br>
 
 # Software
 
-[Image acquisition software](dOPM_image_acquisition_software) <br>
-[Image reslicing and fusion](dOPM_image_reslicing_and_fusion) <br>
+[Image acquisition software](dOPM-image-acquisition-software) <br>
+[Image reslicing and fusion](dOPM-image-reslicing-and-fusion) <br>
 
 # Papers on dOPM
 
