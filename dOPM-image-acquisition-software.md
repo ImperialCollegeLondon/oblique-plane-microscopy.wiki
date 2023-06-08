@@ -23,7 +23,7 @@ A typical acquisition would consist of the following in this order:
 ## Import
 Use the yellow icon with the arrow to import .bin files from this repo into NIS-Elements 
 
-<img src="https://github.com/ImperialCollegeLondon/oblique-plane-microscopy/blob/main/Nikon_acquisition_software_guides/pictures/JOBsExplorerImportJOBDefinitions.PNG" width="400" height="200">
+<img src="https://github.com/ImperialCollegeLondon/oblique-plane-microscopy/blob/main/Nikon_acquisition_software_guides/pictures/JOBsExplorerImportJOBDefinitions.PNG" width="400" height="150">
 
 ## Export
 Right click on the JOBS scripts explorer window space to export .bin files from NIS-Elements
