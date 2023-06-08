@@ -8,10 +8,10 @@ A typical acquisition would consist of the following in this order:
 
 1. Select a x4/10x/20x long working distance air objective
 2. Get plate z profile: uses GetPlateZProfile.bin
-3. Do prefind with brightfield wide-field imaging
+3. Do prefind with brightfield wide-field imaging: uses PrefindPoints.bin
 4. Manually select regions of interest from prefind data
 5. Switch to water immersion 60x objective
-6. Adjust prefind position list of regions of interest so all regions are centred in xyz on microscopes frames dOPM acquisition volume space: uses PrefindPoints.bin
+6. Adjust prefind position list of regions of interest so all regions are centred in xyz on microscopes frames dOPM acquisition volume space: uses AdjustFocusOnPoints.bin
 7. Image beads before acquisition: uses dOPM_acquisition.bin
 8. Do brightfield 60x images of region of interest point list: uses Brightfield.bin
 9. Do dOPM timelapse acquisition of region of interest point list: uses dOPM_acquisition.bin
