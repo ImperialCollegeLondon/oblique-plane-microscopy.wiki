@@ -51,6 +51,6 @@ Objective water cap for 60x/1.2NA water (Objective Water Cap)
 - [pdf](../blob/master/CAD-files/Objective_Water_Cap.pdf)
 <br>
 
-Enclosure parts list/diag/CAD <br>
+_Enclosure parts list/diag/CAD_ <br>
 
-Interlock cable wiring <br>
+_Interlock cable wiring_ <br>
