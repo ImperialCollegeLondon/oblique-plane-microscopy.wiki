@@ -6,4 +6,4 @@ The following documents provide links to relevant software, demo data and guides
 
 * [Reslicing and exporting fused and single-view dOPM data](https://github.com/ImperialCollegeLondon/oblique-plane-microscopy/blob/main/ImageJ_MultiViewReconstruction_Reslice_dOPM/Reslice_dOPM_data_ImageJ_MVR_plugin.pdf)
 
-* [Multiview deconvolution for dOPM]()
+* _Multiview deconvolution for dOPM_
