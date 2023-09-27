@@ -23,8 +23,8 @@ L. Dvinskikh, H. Sparks, L. Brito, K. T. MacLeod, S. E. Harding and C. Dunsby <b
 Scientific Reports, 13, 3342 (2023) <br>
 [https://doi.org/10.1038/s41598-023-29419-w](https://doi.org/10.1038/s41598-023-29419-w)
 
-Alignment and Characterisation of Remote-Refocusing Systems
+Alignment and Characterisation of Remote-Refocusing Systems <br>
 W. Hong, H. Sparks and C. Dunsby
-Applied Optics, 62 (28), pp. 7431-7440 (2023)
+Applied Optics, 62 (28), pp. 7431-7440 (2023) <br>
 [https://doi.org/10.1364/AO.500281](https://doi.org/10.1364/AO.500281)
 
