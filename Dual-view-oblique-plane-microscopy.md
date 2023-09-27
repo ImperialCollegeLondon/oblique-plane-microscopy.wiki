@@ -22,3 +22,8 @@ Dual-view oblique plane microscopy (dOPM) <br>
 H. Sparks, L. Dent, C. Bakal, A. Behrens, G. Salbreux and C. Dunsby <br>
 Biomedical Optics Express, 11 (12), pp. 7204 (2020) <br>
 [https://doi.org/10.1364/BOE.409781](https://doi.org/10.1364/BOE.409781)
+
+Active mesh and neural network pipeline for cell aggregate segmentation <br>
+M. B. Smith, H. Sparks, J. Almagro, A. Chaigne, A. Behrens, C. Dunsby and G. Salbreux <br>
+Biophysical Journal 122, pp.1586-1599 (2023) <br>
+[https://doi.org/10.1016/j.bpj.2023.03.038](https://doi.org/10.1016/j.bpj.2023.03.038)
