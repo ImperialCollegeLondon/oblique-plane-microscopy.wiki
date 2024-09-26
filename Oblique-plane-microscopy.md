@@ -20,7 +20,7 @@ V. Maioli, G. Chennell, H. Sparks, T. Lana, S. Kumar, D. Carling, A. Sardini and
 Scientific Reports, 6, 37777 (2016) <br>
 [http://dx.doi.org/10.1038/srep37777](http://dx.doi.org/10.1038/srep37777)
 
-Environmentally dependent and independent control of cell shape determination during melanoma invasion <br>
+Environmentally dependent and independent control of 3D cell shape <br>
 L. G. Dent, N. Curry, H. Sparks, V. Bousgouni, V. Maioli, S. Kumar, I. Munro, F. Butera, I. Jones, M. Arias-Garcia, L. Rowe-Brown, C. Dunsby and C. Bakal <br>
 Cell Reports, 43 (5), 114016 (2024) <br>
 [https://doi.org/10.1016/j.celrep.2024.114016](https://doi.org/10.1016/j.celrep.2024.114016)
