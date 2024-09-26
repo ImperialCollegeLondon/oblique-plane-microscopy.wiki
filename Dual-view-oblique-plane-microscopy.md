@@ -2,7 +2,7 @@
 The authors do not make any representations as to the completeness or the accuracy of the information contained herein, and disclaim any liability for damages or injuries, whether caused by or arising from the lack of completeness, inaccuracies of the information, misinterpretations of the directions or information or otherwise. The authors, contributors, and owners expressly disclaim any implied warranties and or fitness of use for any particular purpose, even if a particular purpose is indicated in the text.
 
 # Citing
-We ask you to acknowledge specifically the use of any information on dOPM obtained from this wiki and also to cite this paper:
+We ask users of any dOPM-related infomation on this wiki to to cite the paper below and to clearly acknowledge the specific information used:
 
 Dual-view oblique plane microscopy (dOPM) <br>
 H. Sparks, L. Dent, C. Bakal, A. Behrens, G. Salbreux and C. Dunsby <br>
