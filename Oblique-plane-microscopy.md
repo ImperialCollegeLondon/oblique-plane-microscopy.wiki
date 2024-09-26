@@ -17,13 +17,13 @@ Journal of Biophotonics, 9 (3), pp. 311-323 (2016) <br>
 
 Time-lapse 3-D measurements of a glucose biosensor in multicellular spheroids by light sheet fluorescence microscopy in commercial 96-well plates <br>
 V. Maioli, G. Chennell, H. Sparks, T. Lana, S. Kumar, D. Carling, A. Sardini and C. Dunsby <br>
-Scientific Reports 6, 37777 (2016) <br>
+Scientific Reports, 6, 37777 (2016) <br>
 [http://dx.doi.org/10.1038/srep37777](http://dx.doi.org/10.1038/srep37777)
 
 Environmentally dependent and independent control of cell shape determination during melanoma invasion <br>
-L. G. Dent, N. Curry, H. Sparks, V. Bousgouni, V. Maioli, S. Kumar, I. Munro, C. Dunsby and C. Bakal <br>
-bioRxiv <br>
-[https://doi.org/10.1101/2021.10.11.463377](https://doi.org/10.1101/2021.10.11.463377)
+L. G. Dent, N. Curry, H. Sparks, V. Bousgouni, V. Maioli, S. Kumar, I. Munro, F. Butera, I. Jones, M. Arias-Garcia, L. Rowe-Brown, C. Dunsby and C. Bakal <br>
+Cell Reports, 43 (5), 114016 (2024) <br>
+[https://doi.org/10.1016/j.celrep.2024.114016](https://doi.org/10.1016/j.celrep.2024.114016)
 
 3D single-cell shape analysis using geometric deep learning <br>
 M. De Vries, L. Dent, N. Curry, L. Rowe-Brown, V. Bousgouni, A. Tyson, C. Dunsby, C. Bakal <br>
