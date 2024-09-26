@@ -1,6 +1,14 @@
 # Disclaimer
 The authors do not make any representations as to the completeness or the accuracy of the information contained herein, and disclaim any liability for damages or injuries, whether caused by or arising from the lack of completeness, inaccuracies of the information, misinterpretations of the directions or information or otherwise. The authors, contributors, and owners expressly disclaim any implied warranties and or fitness of use for any particular purpose, even if a particular purpose is indicated in the text.
 
+# Citing
+We ask you to acknowledge specifically the use of any information on this wiki and also cite this paper:
+
+Dual-view oblique plane microscopy (dOPM) <br>
+H. Sparks, L. Dent, C. Bakal, A. Behrens, G. Salbreux and C. Dunsby <br>
+Biomedical Optics Express, 11 (12), pp. 7204 (2020) <br>
+[https://doi.org/10.1364/BOE.409781](https://doi.org/10.1364/BOE.409781)
+
 # Components
 [Parts list](../blob/master/parts-list/Full-dOPM-parts-list-v1.00.xlsx) <br>
 [Modifications to Thorlabs parts](../blob/master/parts-list/Thorlabs-parts-modifications.xlsx) <br>
