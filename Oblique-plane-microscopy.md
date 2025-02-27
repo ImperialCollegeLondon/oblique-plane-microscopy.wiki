@@ -29,3 +29,8 @@ Cell Reports, 43 (5), 114016 (2024) <br>
 M. De Vries, L. Dent, N. Curry, L. Rowe-Brown, V. Bousgouni, A. Tyson, C. Dunsby, C. Bakal <br>
 bioRxiv <br>
 [https://doi.org/10.1101/2022.06.17.496550](https://doi.org/10.1101/2022.06.17.496550)
+
+Interpretable phenotypic profiling of 3D cellular morphodynamics <br>
+M. De Vries, R. Naidoo, O. Fourkioti, L. G. Dent, N. Curry, C. Dunsby and C. Bakal <br>
+MICCAI 2024 <br>
+[https://doi.org/10.1007/978-3-031-72117-5_45](https://doi.org/10.1007/978-3-031-72117-5_45)
