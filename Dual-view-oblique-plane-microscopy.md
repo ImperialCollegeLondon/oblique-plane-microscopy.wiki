@@ -35,3 +35,9 @@ Active mesh and neural network pipeline for cell aggregate segmentation <br>
 M. B. Smith, H. Sparks, J. Almagro, A. Chaigne, A. Behrens, C. Dunsby and G. Salbreux <br>
 Biophysical Journal 122, pp.1586-1599 (2023) <br>
 [https://doi.org/10.1016/j.bpj.2023.03.038](https://doi.org/10.1016/j.bpj.2023.03.038)
+
+Imaging of MAP kinase dynamics reveals endocytic regulation of pulsatile signalling and network re-wiring in response to targeted therapy in EGFR-mutant non-small cell lung cancer <br>
+A. Le Marois, S. Bailey, S. Hooper, S. Kumar, H. Sparks, Y. Alexandrov, D. Caswell, F. Frohlich, K. Schlegelmilch, K. Valand, M. Martin, A. Narvaez, C. Swanton, J. Downward, C. Dunsby, P. French and E. Sahai <br>
+Under review <br>
+[https://doi.org/10.1101/2024.05.14.594112](https://doi.org/10.1101/2024.05.14.594112)
+
