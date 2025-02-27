@@ -53,7 +53,7 @@ Objective water cap for 60x/1.2NA water (Objective Water Cap)
 - [pdf](../blob/master/CAD-files/Objective_Water_Cap.pdf)
 
 Enclosure parts
-- [pdf](../blob/enclosure/Nikon_dOPM_enclosure_layout_LRB.pdf)
+- [pdf](../blob/master/enclosure/Nikon_dOPM_enclosure_layout_LRB.pdf)
 
 Interlock cable wiring
-- [pdf](../blob/interlock_cable_wiring_diag/Interlock_setup.pdf)
+- [pdf](../blob/master/interlock_cable_wiring_diag/Interlock_setup.pdf)
