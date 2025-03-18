@@ -6,7 +6,8 @@
 - [CAD files](dOPM-CAD-files)
 - [Alignment protocol](dOPM-alignment-protocol)
 - [Image acquisition protocols](dOPM-acquisition-protocols)
-- [NIS Elements Image acquisition software](dOPM-NIS-Elements-image-acquisition-software)
+- [NIS Elements image acquisition software](dOPM-NIS-Elements-image-acquisition-software)
+- [Micromanager image acquisition software](dOPM-Micromanager-image-acquisition-software)
 - [Image reslicing and fusion](dOPM-image-reslicing-and-fusion)
 
 [Other LSFM](Other-light-sheet-fluorescence-microscopy)
