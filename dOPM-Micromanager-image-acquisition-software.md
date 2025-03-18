@@ -1,0 +1,1 @@
+A beta version of the Micromanager plugin for dOPM image acquisition can be found here.
