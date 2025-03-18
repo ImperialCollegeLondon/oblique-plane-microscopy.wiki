@@ -21,7 +21,7 @@ Biomedical Optics Express, 11 (12), pp. 7204 (2020) <br>
 
 # Software
 
-[Image acquisition software](dOPM-image-acquisition-software) <br>
+[NIS Elements Image acquisition software](dOPM-NIS-Elements-image-acquisition-software) <br>
 [Image reslicing and fusion](dOPM-image-reslicing-and-fusion) <br>
 
 # Papers on dOPM
