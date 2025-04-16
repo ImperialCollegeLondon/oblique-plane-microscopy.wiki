@@ -1,6 +1,11 @@
 # Disclaimer
 The authors do not make any representations as to the completeness or the accuracy of the information contained herein, and disclaim any liability for damages or injuries, whether caused by or arising from the lack of completeness, inaccuracies of the information, misinterpretations of the directions or information or otherwise. The authors, contributors, and owners expressly disclaim any implied warranties and or fitness of use for any particular purpose, even if a particular purpose is indicated in the text.
 
+# IP
+OPM and dOPM are protected for commercial use by two patents
+OPM - WO/2010/012980
+dOPM - WO/2021/058939
+
 # Citing
 We ask users of any dOPM-related infomation on this wiki to to cite the paper below and to acknowledge clearly the specific information used:
 
