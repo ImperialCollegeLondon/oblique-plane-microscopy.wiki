@@ -30,7 +30,7 @@ Biomedical Optics Express, 11 (12), pp. 7204 (2020) <br>
 [Micromanager image acquisition software](dOPM-Micromanager-image-acquisition-software) <br>
 [Image reslicing and fusion](dOPM-image-reslicing-and-fusion) <br>
 
-# Papers on dOPM
+# Papers related to dOPM
 
 Dual-view oblique plane microscopy (dOPM) <br>
 H. Sparks, L. Dent, C. Bakal, A. Behrens, G. Salbreux and C. Dunsby <br>
@@ -46,4 +46,14 @@ Imaging of MAP kinase dynamics reveals endocytic regulation of pulsatile signall
 A. Le Marois, S. Bailey, S. Hooper, S. Kumar, H. Sparks, Y. Alexandrov, D. Caswell, F. Frohlich, K. Schlegelmilch, K. Valand, M. Martin, A. Narvaez, C. Swanton, J. Downward, C. Dunsby, P. French and E. Sahai <br>
 Under review <br>
 [https://doi.org/10.1101/2024.05.14.594112](https://doi.org/10.1101/2024.05.14.594112)
+
+Multimodal profiling unveils a reversible basal-like breast cancer cell state resistant to AKT inhibition <br>
+C. D. H. Ratcliffe, H. Sparks, G. L. M. Boezio, Y. Alexandrov, R. P. Jenkins, A. Le Marois, P. Soro-Barrio, R. Lee, S. Strohbuecker, S. Joshi, J. K. Ellis, A-M. Fortier, N. Gustafsson, A. C. Cunha, M. Park, J. I. MacRae, A. Serio, J. Briscoe, A. Riddell, S. T. Barry, C. Dunsby and E. Sahai <br>
+Under review <br>
+[https://doi.org/10.1101/2025.06.06.658331](https://doi.org/10.1101/2025.06.06.658331)
+
+Cleared tissue dual-view oblique plane microscopy <br>
+L. Dvinskikh, H. Sparks, D. Ennis, R. Sarnataro, D. Carreno, D. T. Riglar, P. Cunnea, I. A. McNeish and C. Dunsby <br>
+Under review <br>
+[https://doi.org/10.1101/2025.05.12.653537](https://doi.org/10.1101/2025.05.12.653537)
 
