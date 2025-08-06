@@ -1,1 +1,1 @@
-A beta version of the Micromanager plugin for dOPM image acquisition can be found here.
+A beta version of the Micromanager plugin for dOPM image acquisition can be found [here](https://github.com/imperial-photonics/dOPM_MM2).
