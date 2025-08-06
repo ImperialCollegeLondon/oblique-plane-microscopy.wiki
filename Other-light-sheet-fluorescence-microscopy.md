@@ -1,3 +1,8 @@
+Development a flexible light‐sheet fluorescence microscope for high‐speed 3D imaging of calcium dynamics and 3D imaging of cellular microstructure <br>
+H. Sparks, L. Dvinskikh, J. M. Firth, A. J. Francis, S. E. Harding, C Paterson, K. T. MacLeod and C. Dunsby <br>
+Journal of Biophotonics, e201960239 (2020) <br>
+[https://doi.org/10.1002/jbio.201960239](https://doi.org/10.1002/jbio.201960239)
+
 Video-rate remote refocusing through continuous oscillation of a membrane deformable mirror <br>
 T. Wright, H. Sparks, C. Paterson and C.Dunsby <br>
 J. Phys. Photonics, 3, 045004 (2021) <br>
