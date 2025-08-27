@@ -54,7 +54,7 @@ Under review <br>
 [https://doi.org/10.1101/2025.06.06.658331](https://doi.org/10.1101/2025.06.06.658331)
 
 Cleared tissue dual-view oblique plane microscopy <br>
-L. Dvinskikh, H. Sparks, D. Ennis, R. Sarnataro, D. Carreno, D. T. Riglar, P. Cunnea, I. A. McNeish and C. Dunsby <br>
-Under review <br>
-[https://doi.org/10.1101/2025.05.12.653537](https://doi.org/10.1101/2025.05.12.653537)
+L. Dvinskikh, H. Sparks, L. Rowe-Brown, W. Hong, D. Ennis, R. Sarnataro, D. Carreno, F. S. Tissot, C. Lo Celso, D. T. Riglar, P. Cunnea, I. A. McNeish, and C. Dunsby <br>
+Biomedical Optics Express 16 (9), pp. 3725-3739 (2025) <br>
+[https://doi.org/10.1364/BOE.572592](https://doi.org/10.1364/BOE.572592)
 
