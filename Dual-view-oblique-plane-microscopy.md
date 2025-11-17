@@ -58,3 +58,9 @@ L. Dvinskikh, H. Sparks, L. Rowe-Brown, W. Hong, D. Ennis, R. Sarnataro, D. Carr
 Biomedical Optics Express 16 (9), pp. 3725-3739 (2025) <br>
 [https://doi.org/10.1364/BOE.572592](https://doi.org/10.1364/BOE.572592)
 
+A plastic EMP1⁺ to LGR5⁺ cell state conversion as a bypass to KRAS-G12D pharmacological inhibition in metastatic colorectal cancer <br>
+A. Centonze, A-J. Roura, M. Novillo-Font, C. Giordano, X. Hernando-Momblona, M. Llanses, P. Prats, M. Sevillano, D. Cabot, M. Novell, G. Pabst, F. Andersch, A. Cañellas-Socias, C. Zhang, N-N. Giakoumakis, H. Sparks, C. Dunsby, J. Colombelli, A. Fernández-Barral, E. Sancho, C. Stephan-Otto Attolini, A. Muñoz, A. Barbachano, H. G. Palmer, J. Martínez-Quintanilla, J. Zuber, C. Blaj, E. Quintana, C. Cortina and E. Batlle <br>
+Cancer Discovery 2025 <br>
+[https://doi.org/10.1158/2159-8290.CD-25-0679](https://doi.org/10.1158/2159-8290.CD-25-0679)
+
+
