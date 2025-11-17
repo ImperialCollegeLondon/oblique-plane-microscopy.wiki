@@ -63,4 +63,9 @@ A. Centonze, A-J. Roura, M. Novillo-Font, C. Giordano, X. Hernando-Momblona, M. 
 Cancer Discovery 2025 <br>
 [https://doi.org/10.1158/2159-8290.CD-25-0679](https://doi.org/10.1158/2159-8290.CD-25-0679)
 
+High Content 3D Imaging by Dual-View Oblique Plane Microscopy <br>
+H. Sparks, L. Rowe-Brown, Y. Alexandrov, N. Gustafsson, L. Dvinskikh, N. Curry, J. Culley, M. Lee, A. Le Marois, C. D. H. Ratcliffe, T. A. Phillips, C. Owczarek, M. Arias Garcia, M. Llanses, T. Suckert, J. Pelletier, C. Cortina, W. Hong, E. Garcia, Z. Xu, S. Zhang, G. Stassi, E. Batlle, J. Colombelli, M. Parsons, C. Bakal, N. O. Carragher, E. Sahai and C. Dunsby <br>
+Accepted for publication in PNAS Nexus, 2025
+
+
 
