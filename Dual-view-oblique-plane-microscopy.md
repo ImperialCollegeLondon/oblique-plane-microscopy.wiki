@@ -67,6 +67,6 @@ High Content 3D Imaging by Dual-View Oblique Plane Microscopy <br>
 H. Sparks, L. Rowe-Brown, Y. Alexandrov, N. Gustafsson, L. Dvinskikh, N. Curry, J. Culley, M. Lee, A. Le Marois, C. D. H. Ratcliffe, T. A. Phillips, C. Owczarek, M. Arias Garcia, M. Llanses, T. Suckert, J. Pelletier, C. Cortina, W. Hong, E. Garcia, Z. Xu, S. Zhang, G. Stassi, E. Batlle, J. Colombelli, M. Parsons, C. Bakal, N. O. Carragher, E. Sahai and C. Dunsby <br>
 Accepted for publication in PNAS Nexus <br> 
 [https://doi.org/10.1093/pnasnexus/pgaf370](https://doi.org/10.1093/pnasnexus/pgaf370) <br>
-For code associated with paper, see [dOPM-HCA](../blob/master/dOPM-HCA)
+For code associated with paper, see [dOPM-HCA](../blob/master/dOPM-HCA) and [Vectorial dOPM modelling](Vectorial-dOPM-modelling)
 
 
